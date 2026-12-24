@@ -1,30 +1,28 @@
-# 💫 About Me:
-🌱 I’m currently learning **React, Node.js**<br>💬 Ask me about **Web Dev & C++**<br>📫 Reach me at: shiva.shri0055@gmail.com<br>⚡ Fun fact: I love coding challenges
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=shivanshshri"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=shivanshshri&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=shivanshshri&mode=dark&v=2026-11-11" width="100%" alt="Shivansh Shrivastav's repositories as a metro map, one line per language" />
+</picture></a>
 
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/shivansh.shrivastav.141092) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shiv_ansh.55) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shivansh-shrivastav-983a63311) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/shiv_anshShri) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shiva.shri0055@gmail.com) 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=shivanshshri&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=shivanshshri&mode=dark&v=2026-11-11" width="100%" alt="About Shivansh Shrivastav: Turning ideas into apps · Flutter | Firebase | C++ · Focused on real-time systems &amp;amp; clean architecture · Always learning, always building" />
+</picture>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=shivanshshri&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=shivanshshri&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=shivanshshri&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+<a href="https://github.com/shivanshshri/node-practice"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=shivanshshri&i=0&r=node-practice&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=shivanshshri&i=0&r=node-practice&mode=dark&v=2026-11-11" width="49%" alt="node-practice: " /></picture></a> <a href="https://github.com/shivanshshri/portfolio-website"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=shivanshshri&i=1&r=portfolio-website&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=shivanshshri&i=1&r=portfolio-website&mode=dark&v=2026-11-11" width="49%" alt="portfolio-website: " /></picture></a>
+<a href="https://github.com/shivanshshri/breast--cancer-predictionSystem"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=shivanshshri&i=2&r=breast--cancer-predictionSystem&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=shivanshshri&i=2&r=breast--cancer-predictionSystem&mode=dark&v=2026-11-11" width="49%" alt="breast--cancer-predictionSystem: " /></picture></a> <a href="https://github.com/shivanshshri/Matrix-Operation"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=shivanshshri&i=3&r=Matrix-Operation&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=shivanshshri&i=3&r=Matrix-Operation&mode=dark&v=2026-11-11" width="49%" alt="Matrix-Operation: " /></picture></a>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=shivanshshri&theme=rose&no-frame=true&no-bg=false&margin-w=4)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=shivanshshri&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=shivanshshri&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML, Dart, C++, CSS, CMake, EJS" />
+</picture>
 
-# 🎯 Leetcode Stats:
-![Leetcode Stats](https://leetcard.jacoblin.cool/shivansh_shri)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=shivanshshri&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=shivanshshri&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
+<a href="https://github.com/shivanshshri">GitHub</a>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=shivanshshri&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=shivanshshri&icon=6&color=4)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shivanshshri">GitSkins</a></sub>
